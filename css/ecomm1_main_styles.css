@@ -1,0 +1,49 @@
+body {
+    background-color: beige;
+    width: 100%;
+    margin: 0;
+}
+
+img {
+    border: 2px solid green;
+}
+
+#ecomm1MainContentHeading {
+    text-align: center;
+    min-height: 10px;
+}
+
+#ecomm1Nav {
+    background-image: url('../images/ecomm1Main_Gemini.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 300px;
+}
+
+#popular-retail-product-categories-list {
+    width: 100%;
+}
+
+footer {
+    background-color: rgb(160, 215, 236);
+}
+
+ul {
+    list-style-type: none;
+}
+
+.small-card-display {
+    margin: 5px 8px 3px 5px;
+    border: 2px solid rgb(360, 215, 130);
+    padding: 0 2px 0 2px;
+}
+
+.flex-display {
+    display: flex;
+}
+
+#popular-retail-product-categories-list li figure img {
+    width: 250px;
+    height: 200px;
+}
